@@ -1,5 +1,5 @@
 {
-  "issued": 1795608764651,
+  "issued": 1795883996946,
   "never": [],
   "off": [],
   "plugins": [],
@@ -9,20 +9,20 @@
     "apks": {
       "universal": {
         "mirror": null,
-        "sha256": "e546e31ce199d230b7207b2089f9f35c5c880f8081d8f44227c96d1d783987ae",
-        "size": 30301610,
-        "url": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/v5.4.47/ApnaTV-5.4.47.apk"
+        "sha256": "2e23bc15d0621294da05aefdc1236609bfdae0b80042a161c71a45b99f6e4725",
+        "size": 30237277,
+        "url": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/v5.4.74/ApnaTV-5.4.74.apk"
       }
     },
     "minSdk": 28,
-    "notes": "Tez loading aur pehle se smooth app · Movies ab pehle se jaldi load hoti hain · Design mein kuch sudhaar",
-    "notesEn": "Faster loading and smoother app · Movies load faster than before · Some UI improvements",
-    "notesHi": "तेज़ लोडिंग और पहले से स्मूद ऐप · मूवीज़ अब पहले से जल्दी लोड होती हैं · डिज़ाइन में कुछ सुधार",
-    "phoneFrom": 1795608764626,
+    "notes": "Naye sources jode gaye; Downloads tez aur naye design mein; Kuch UI sudhaar aur bug fixes",
+    "notesEn": "New sources added; Faster downloads with a new look; Some UI improvements and bug fixes",
+    "notesHi": "नए सोर्स जोड़े गए; डाउनलोड तेज़ और नए डिज़ाइन में; कुछ UI सुधार और बग फ़िक्स",
+    "phoneFrom": 1795883996914,
     "required": false,
-    "tvFrom": 1795608764626,
-    "versionCode": 473043,
-    "versionName": "5.4.47"
+    "tvFrom": 1795883996914,
+    "versionCode": 477623,
+    "versionName": "5.4.74"
   },
   "v": 1
 }

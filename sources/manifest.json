@@ -1,0 +1,129 @@
+{
+  "name": "Apna sources",
+  "version": "5.4.74",
+  "description": "Apna TV's own sources: asked by TMDB id",
+  "scrapers": [
+    {
+      "id": "apna-movy",
+      "name": "Movy",
+      "description": "Films and episodes by TMDB id (HLS, up to 4K)",
+      "version": "1.0.0",
+      "filename": "apna-movy.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-wing",
+      "name": "Wing",
+      "description": "Direct MKV / MP4 files by TMDB id (up to 4K, Hindi dual audio)",
+      "version": "1.0.0",
+      "filename": "apna-wing.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-moviebox",
+      "name": "MovieBox",
+      "description": "MP4 / DASH by TMDB id, original audio and dubs (Hindi first)",
+      "version": "1.0.0",
+      "filename": "apna-moviebox.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-megaplay",
+      "name": "MegaPlay",
+      "description": "Anime HLS (sub / dub)",
+      "version": "1.0.0",
+      "filename": "apna-megaplay.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "ja"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-anikoto",
+      "name": "Anikoto",
+      "description": "Anime HLS from several servers",
+      "version": "1.0.0",
+      "filename": "apna-anikoto.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "ja"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-animesalt",
+      "name": "AnimeSalt",
+      "description": "Anime with several audio tracks",
+      "version": "1.0.0",
+      "filename": "apna-animesalt.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "ja"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-animeworld",
+      "name": "AnimeWorld",
+      "description": "Anime, Hindi and other audio",
+      "version": "1.0.0",
+      "filename": "apna-animeworld.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "ja"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-kickassanime",
+      "name": "KickAssAnime",
+      "description": "Anime HLS with subtitles",
+      "version": "1.0.0",
+      "filename": "apna-kickassanime.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "ja"
+      ],
+      "enabled": true
+    }
+  ]
+}
