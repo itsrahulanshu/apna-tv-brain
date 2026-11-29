@@ -1,5 +1,5 @@
 {
-  "issued": 1795883996946,
+  "issued": 1795938517915,
   "never": [],
   "off": [],
   "plugins": [],
@@ -9,20 +9,20 @@
     "apks": {
       "universal": {
         "mirror": null,
-        "sha256": "2e23bc15d0621294da05aefdc1236609bfdae0b80042a161c71a45b99f6e4725",
-        "size": 30237277,
-        "url": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/v5.4.74/ApnaTV-5.4.74.apk"
+        "sha256": "9abe8f544a36a87520e7f83d758cef4804e8a8b1b65a12275767cd80581a8e56",
+        "size": 30245564,
+        "url": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/v5.4.75/ApnaTV-5.4.75.apk"
       }
     },
     "minSdk": 28,
-    "notes": "Naye sources jode gaye; Downloads tez aur naye design mein; Kuch UI sudhaar aur bug fixes",
-    "notesEn": "New sources added; Faster downloads with a new look; Some UI improvements and bug fixes",
-    "notesHi": "नए सोर्स जोड़े गए; डाउनलोड तेज़ और नए डिज़ाइन में; कुछ UI सुधार और बग फ़िक्स",
-    "phoneFrom": 1795883996914,
+    "notes": "Ab sahi film aur episode chalta hai; Live TV mein zyada channel, HD favourite; App update ab ek hi page par",
+    "notesEn": "The right film and episode now play; More Live TV channels, HD favourites; App updates now happen on one page",
+    "notesHi": "अब सही फ़िल्म और एपिसोड चलता है; लाइव टीवी में ज़्यादा चैनल, HD फ़ेवरेट; ऐप अपडेट अब एक ही पेज पर",
+    "phoneFrom": 1795938517886,
     "required": false,
-    "tvFrom": 1795883996914,
-    "versionCode": 477623,
-    "versionName": "5.4.74"
+    "tvFrom": 1795938517886,
+    "versionCode": 478534,
+    "versionName": "5.4.75"
   },
   "v": 1
 }
