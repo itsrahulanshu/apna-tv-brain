@@ -1,10 +1,27 @@
 {
-  "issued": 1795943669425,
+  "issued": 1796279575576,
   "never": [],
   "off": [],
   "plugins": [],
   "repoMoved": {},
   "repos": [],
+  "sources": {
+    "bottom": [
+      "VegaMovies",
+      "Desicinemas",
+      "Hdmovie2"
+    ],
+    "top": [
+      "nuvio:apna-moviebox",
+      "nuvio:karnis",
+      "nuvio:soryn",
+      "nuvio:phraxis",
+      "stremio:community.desiflix.serials",
+      "Bollyflix",
+      "AllMovieLandProvider",
+      "Animesalt"
+    ]
+  },
   "update": {
     "apks": {
       "universal": {
