@@ -1,5 +1,5 @@
 {
-  "issued": 1796292062590,
+  "issued": 1796306506276,
   "never": [],
   "off": [],
   "plugins": [],
@@ -16,21 +16,43 @@
     "bottom": [
       "VegaMovies",
       "Desicinemas",
-      "Hdmovie2"
+      "Hdmovie2",
+      "Bollyflix",
+      "OttSource",
+      "EasyPlayProvider",
+      "DamiTVProvider",
+      "AniPm",
+      "ToonTales",
+      "Topcartoons"
     ],
     "offProviders": [
       "📺 ZEE 5"
     ],
     "top": [
-      "nuvio:apna-moviebox",
-      "nuvio:karnis",
-      "nuvio:soryn",
-      "nuvio:phraxis",
+      "Hdhub4u",
+      "VegaMoviesProvider",
+      "MoviesDrive",
       "stremio:community.desiflix.serials",
-      "Bollyflix",
-      "AllMovieLandProvider",
+      "stremio:org.debridin.cinema",
+      "DesiSerialsProvider",
+      "JioTVPlusProvider",
+      "ClownIPTVProvider",
+      "NextGenTV",
+      "EliteStreams",
+      "JioTV",
+      "CricifyProvider",
+      "SKTechProvider",
+      "DaddyLiveProvider",
+      "PlayZTVProvider",
+      "LivXowProvider",
       "Animesalt",
-      "JioTVPlusProvider"
+      "AnimeDekhoProvider",
+      "AnimeWorldIndia",
+      "NetNaija",
+      "Animedubhindi",
+      "RareAnimesIndia",
+      "AnimeSky",
+      "Piratexplay"
     ]
   },
   "update": {
