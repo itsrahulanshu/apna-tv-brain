@@ -1,5 +1,5 @@
 {
-  "issued": 1796279575576,
+  "issued": 1796280786853,
   "never": [],
   "off": [],
   "plugins": [],
@@ -26,20 +26,20 @@
     "apks": {
       "universal": {
         "mirror": null,
-        "sha256": "1a0e1660a062eada16acc193803ce72104a781f8e873931718d31a023605287c",
-        "size": 30245604,
-        "url": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/v5.4.76/ApnaTV-5.4.76.apk"
+        "sha256": "256679dc7f89eb0dd610f5483f234e15e8d9972522240d5dc3b798d497a74b57",
+        "size": 30285033,
+        "url": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/v5.4.89/ApnaTV-5.4.89.apk"
       }
     },
     "minSdk": 28,
-    "notes": "Ab sahi film aur episode chalta hai; Live TV mein zyada channel, HD favourite; App update ab ek hi page par",
-    "notesEn": "The right film and episode now play; More Live TV channels, HD favourites; App updates now happen on one page",
-    "notesHi": "अब सही फ़िल्म और एपिसोड चलता है; लाइव टीवी में ज़्यादा चैनल, HD फ़ेवरेट; ऐप अपडेट अब एक ही पेज पर",
-    "phoneFrom": 1795943669385,
+    "notes": "Filmein jaldi chalti hain; Aapki pasand ki picks; Series aur Anime behtar",
+    "notesEn": "Films start faster; Smarter picks for you; Better series and anime",
+    "notesHi": "फ़िल्में जल्दी चलती हैं; आपकी पसंद की पिक्स; सीरीज़ और एनिमे बेहतर",
+    "phoneFrom": 1796280786829,
     "required": false,
-    "tvFrom": 1795943669385,
-    "versionCode": 478624,
-    "versionName": "5.4.76"
+    "tvFrom": 1796280786829,
+    "versionCode": 484233,
+    "versionName": "5.4.89"
   },
   "v": 1
 }
