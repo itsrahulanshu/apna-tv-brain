@@ -1,8 +1,15 @@
 {
-  "issued": 1796280786853,
+  "issued": 1796287643225,
   "never": [],
   "off": [],
   "plugins": [],
+  "push": [
+    {
+      "name": "JioTVPlusProvider",
+      "repo": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
+      "version": 0
+    }
+  ],
   "repoMoved": {},
   "repos": [],
   "sources": {
@@ -19,7 +26,8 @@
       "stremio:community.desiflix.serials",
       "Bollyflix",
       "AllMovieLandProvider",
-      "Animesalt"
+      "Animesalt",
+      "JioTVPlusProvider"
     ]
   },
   "update": {
