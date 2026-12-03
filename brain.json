@@ -1,5 +1,5 @@
 {
-  "issued": 1796287643225,
+  "issued": 1796292062590,
   "never": [],
   "off": [],
   "plugins": [],
@@ -17,6 +17,9 @@
       "VegaMovies",
       "Desicinemas",
       "Hdmovie2"
+    ],
+    "offProviders": [
+      "📺 ZEE 5"
     ],
     "top": [
       "nuvio:apna-moviebox",
