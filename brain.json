@@ -1,5 +1,5 @@
 {
-  "issued": 1796411955597,
+  "issued": 1796413639830,
   "never": [],
   "off": [],
   "plugins": [
@@ -18,10 +18,6 @@
     {
       "name": "KisskhProvider",
       "repo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
-    },
-    {
-      "name": "The Movie Flix",
-      "repo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json"
     },
     {
       "name": "4khdHub",
