@@ -1,5 +1,5 @@
 {
-  "issued": 1796393451927,
+  "issued": 1796408385515,
   "never": [],
   "off": [],
   "plugins": [],
@@ -25,6 +25,13 @@
       "ToonTales",
       "Topcartoons",
       "stremio:community.desiflix.serials"
+    ],
+    "install": [
+      {
+        "kind": "stremio",
+        "name": "com.cncverse.stremiobridge.p26fqckzzmlcy3d",
+        "url": "https://cncverse.dpdns.org/u/p_26fqckzzmlcy3d/manifest.json"
+      }
     ],
     "offProviders": [
       "📺 ZEE 5"
