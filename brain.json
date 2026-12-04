@@ -1,5 +1,5 @@
 {
-  "issued": 1796306506276,
+  "issued": 1796383271431,
   "never": [],
   "off": [],
   "plugins": [],
@@ -29,11 +29,13 @@
       "📺 ZEE 5"
     ],
     "top": [
-      "Hdhub4u",
-      "VegaMoviesProvider",
-      "MoviesDrive",
+      "nuvio:apna-moviebox",
       "stremio:community.desiflix.serials",
       "stremio:org.debridin.cinema",
+      "nuvio:apna-movy",
+      "nuvio:karnis",
+      "nuvio:soryn",
+      "nuvio:phraxis",
       "DesiSerialsProvider",
       "JioTVPlusProvider",
       "ClownIPTVProvider",
