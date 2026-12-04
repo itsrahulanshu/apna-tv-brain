@@ -1,5 +1,5 @@
 {
-  "issued": 1796383271431,
+  "issued": 1796387452733,
   "never": [],
   "off": [],
   "plugins": [],
@@ -23,14 +23,14 @@
       "DamiTVProvider",
       "AniPm",
       "ToonTales",
-      "Topcartoons"
+      "Topcartoons",
+      "stremio:community.desiflix.serials"
     ],
     "offProviders": [
       "📺 ZEE 5"
     ],
     "top": [
       "nuvio:apna-moviebox",
-      "stremio:community.desiflix.serials",
       "stremio:org.debridin.cinema",
       "nuvio:apna-movy",
       "nuvio:karnis",
