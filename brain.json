@@ -1,5 +1,5 @@
 {
-  "issued": 1796387452733,
+  "issued": 1796393451927,
   "never": [],
   "off": [],
   "plugins": [],
@@ -55,6 +55,40 @@
       "RareAnimesIndia",
       "AnimeSky",
       "Piratexplay"
+    ],
+    "topAnime": [
+      "Animesalt",
+      "AnimeDekhoProvider",
+      "AnimeWorldIndia",
+      "Piratexplay",
+      "Animedubhindi",
+      "RareAnimesIndia",
+      "AnimeSky",
+      "nuvio:apna-moviebox",
+      "stremio:org.debridin.cinema",
+      "nuvio:apna-movy",
+      "nuvio:karnis",
+      "nuvio:soryn",
+      "nuvio:phraxis"
+    ],
+    "topFilms": [
+      "nuvio:apna-moviebox",
+      "stremio:org.debridin.cinema",
+      "nuvio:apna-movy",
+      "nuvio:karnis",
+      "nuvio:soryn",
+      "nuvio:phraxis",
+      "NetNaija"
+    ],
+    "topSeries": [
+      "nuvio:apna-moviebox",
+      "stremio:org.debridin.cinema",
+      "nuvio:apna-movy",
+      "nuvio:karnis",
+      "nuvio:soryn",
+      "nuvio:phraxis",
+      "DesiSerialsProvider",
+      "NetNaija"
     ]
   },
   "update": {
