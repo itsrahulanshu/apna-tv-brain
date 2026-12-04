@@ -1,5 +1,5 @@
 {
-  "issued": 1796414847059,
+  "issued": 1796418329281,
   "never": [],
   "off": [],
   "plugins": [
@@ -57,7 +57,8 @@
       "nuvio:fyndra",
       "nuvio:RiveStream",
       "nuvio:RogMovies",
-      "RareAnimesIndia"
+      "RareAnimesIndia",
+      "XDMovies"
     ],
     "offProviders": [
       "📺 ZEE 5"
