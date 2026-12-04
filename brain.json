@@ -1,5 +1,5 @@
 {
-  "issued": 1796413639830,
+  "issued": 1796414847059,
   "never": [],
   "off": [],
   "plugins": [
@@ -56,7 +56,8 @@
       "nuvio:zevran",
       "nuvio:fyndra",
       "nuvio:RiveStream",
-      "nuvio:RogMovies"
+      "nuvio:RogMovies",
+      "RareAnimesIndia"
     ],
     "offProviders": [
       "📺 ZEE 5"
@@ -84,7 +85,6 @@
       "AnimeWorldIndia",
       "NetNaija",
       "Animedubhindi",
-      "RareAnimesIndia",
       "AnimeSky",
       "Piratexplay"
     ],
@@ -94,7 +94,6 @@
       "AnimeWorldIndia",
       "Piratexplay",
       "Animedubhindi",
-      "RareAnimesIndia",
       "AnimeSky",
       "nuvio:apna-moviebox",
       "stremio:org.debridin.cinema",
