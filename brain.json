@@ -1,8 +1,37 @@
 {
-  "issued": 1796409742235,
+  "issued": 1796411955597,
   "never": [],
   "off": [],
-  "plugins": [],
+  "plugins": [
+    {
+      "name": "SonyLIVProvider",
+      "repo": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json"
+    },
+    {
+      "name": "UHDmoviesProvider",
+      "repo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+    },
+    {
+      "name": "Moviesmod",
+      "repo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+    },
+    {
+      "name": "KisskhProvider",
+      "repo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+    },
+    {
+      "name": "The Movie Flix",
+      "repo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json"
+    },
+    {
+      "name": "4khdHub",
+      "repo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json"
+    },
+    {
+      "name": "TamilToon",
+      "repo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json"
+    }
+  ],
   "push": [
     {
       "name": "JioTVPlusProvider",
@@ -25,6 +54,13 @@
       "ToonTales",
       "Topcartoons",
       "stremio:community.desiflix.serials"
+    ],
+    "off": [
+      "nuvio:lyrin",
+      "nuvio:zevran",
+      "nuvio:fyndra",
+      "nuvio:RiveStream",
+      "nuvio:RogMovies"
     ],
     "offProviders": [
       "📺 ZEE 5"

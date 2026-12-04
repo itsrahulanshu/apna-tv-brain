@@ -1,6 +1,6 @@
 {
   "name": "Apna sources",
-  "version": "5.4.74",
+  "version": "5.4.96",
   "description": "Apna TV's own sources: asked by TMDB id",
   "scrapers": [
     {
@@ -122,6 +122,204 @@
       ],
       "contentLanguage": [
         "ja"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-hicine",
+      "name": "HiCine",
+      "description": "Bollywood + Hindi dubbed films and series (HiCine)",
+      "version": "1.0.13",
+      "filename": "apna-hicine.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-histream",
+      "name": "HiStream",
+      "description": "Bollywood and Hindi films by TMDB id (HiStream)",
+      "version": "1.0.17",
+      "filename": "apna-histream.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ja",
+        "ko",
+        "ta",
+        "te"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-katmoviehd",
+      "name": "KatMovieHD",
+      "description": "Hindi dubbed Hollywood and K-drama (KatMovieHD)",
+      "version": "1.0.21",
+      "filename": "apna-katmoviehd.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-pikahd",
+      "name": "PikaHD",
+      "description": "Hindi dubbed anime (PikaHD)",
+      "version": "1.0.10",
+      "filename": "apna-pikahd.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ja"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-rareanimes",
+      "name": "RareAnimes",
+      "description": "Hindi dubbed anime and cartoons (RareAnimes)",
+      "version": "1.0.14",
+      "filename": "apna-rareanimes.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "hi",
+        "ml",
+        "ta",
+        "te"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-ssrmovies",
+      "name": "SSR Movies",
+      "description": "Bollywood dual audio (SSR Movies)",
+      "version": "1.0.15",
+      "filename": "apna-ssrmovies.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-multimovies",
+      "name": "MultiMovies",
+      "description": "Hindi dubbed South and Hollywood films (MultiMovies)",
+      "version": "1.0.0",
+      "filename": "apna-multimovies.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-toonstream",
+      "name": "ToonStream",
+      "description": "Hindi cartoons and anime (ToonStream)",
+      "version": "1.0.0",
+      "filename": "apna-toonstream.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ja"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-kartoons",
+      "name": "Kartoons",
+      "description": "Hindi cartoons (Kartoons)",
+      "version": "1.0.6",
+      "filename": "apna-kartoons.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-hdmovie2",
+      "name": "HDMovie2",
+      "description": "Bollywood films (HDMovie2)",
+      "version": "1.1.0",
+      "filename": "apna-hdmovie2.js",
+      "supportedTypes": [
+        "movie"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-streamflix",
+      "name": "StreamFlix",
+      "description": "Films from the StreamFlix app API",
+      "version": "1.0.0",
+      "filename": "apna-streamflix.js",
+      "supportedTypes": [
+        "movie"
+      ],
+      "contentLanguage": [
+        "hi"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "apna-movieblast",
+      "name": "MovieBlast",
+      "description": "Films and series from the MovieBlast app API",
+      "version": "1.0.0",
+      "filename": "apna-movieblast.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "te"
       ],
       "enabled": true
     }
