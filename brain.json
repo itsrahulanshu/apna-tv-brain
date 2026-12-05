@@ -1,5 +1,5 @@
 {
-  "issued": 1796418348054,
+  "issued": 1796467915925,
   "never": [
     "XDMovies"
   ],
@@ -128,20 +128,20 @@
     "apks": {
       "universal": {
         "mirror": null,
-        "sha256": "256679dc7f89eb0dd610f5483f234e15e8d9972522240d5dc3b798d497a74b57",
-        "size": 30285033,
-        "url": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/v5.4.89/ApnaTV-5.4.89.apk"
+        "sha256": "3a2694a1594e31fc990db94cadef3fd353a396200b6dc0559a165ea9a82c5461",
+        "size": 30460333,
+        "url": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/v5.4.99/ApnaTV-5.4.99.apk"
       }
     },
     "minSdk": 28,
-    "notes": "Filmein jaldi chalti hain; Aapki pasand ki picks; Series aur Anime behtar",
-    "notesEn": "Films start faster; Smarter picks for you; Better series and anime",
-    "notesHi": "फ़िल्में जल्दी चलती हैं; आपकी पसंद की पिक्स; सीरीज़ और एनिमे बेहतर",
-    "phoneFrom": 1796280786829,
+    "notes": "Home aapki pasand ka; Naya sundar player; Behtar sources, kam rukawat",
+    "notesEn": "Home picks match your taste; Smoother, cleaner player; Better sources, fewer stops",
+    "notesHi": "होम आपकी पसंद का; नया सुंदर प्लेयर; बेहतर सोर्स, कम रुकावट",
+    "phoneFrom": 1796467915895,
     "required": false,
-    "tvFrom": 1796280786829,
-    "versionCode": 484233,
-    "versionName": "5.4.89"
+    "tvFrom": 1796467915895,
+    "versionCode": 487348,
+    "versionName": "5.4.99"
   },
   "v": 1
 }
