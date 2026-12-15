@@ -1,0 +1,17 @@
+{
+  "file": "brain-mac.json",
+  "issued": 1797328602076,
+  "switches": {},
+  "update": {
+    "build": 6,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/mac-v1.0.5/ApnaTV-mac-arm64-1.0.5.dmg",
+    "notes": "- Window band karne par film ruk jati hai; Dock se kholiye, wahin se chaliye\n- Volume ab neeche bar mein dikhta hai\n- Downloads naya: series → season → episode photo aur kahani ke saath, 99% par atakna theek, \"Downloads mein dekhiye\" dabaiye\n- Live TV: ▲▼ se channel badliye, C dabakar channel list, abhi kya chal raha hai, \"Aapke Liye\"\n- Settings: Poora reset, \"Sab bhool jaiye\", settings mein search, App update naya\n- Nuvio aur Stremio sources Settings mein; zyada links; Anime ke sab shows\n- Agla season, \"Film khatam hone wali hai\", net dheema ho to kam quality, Pasand / Nahi pasand",
+    "notesEn": "- Closing the window pauses the film; reopen from the Dock to carry on\n- Volume now shows in the bottom bar\n- New Downloads: series → seasons → episodes with stills and stories, no more stuck at 99%, a clickable \"see Downloads\"\n- Live TV: ▲▼ changes channel, C opens the channel list, what's on now, \"For you\"\n- Settings: Full reset, \"Forget everything\", settings search, a new App update section\n- Nuvio and Stremio sources in Settings; more links; every Anime show\n- Next season, \"Film ending soon\", lower quality on a slow net, Like / Dislike",
+    "notesHi": "- विंडो बंद करने पर फ़िल्म रुक जाती है; Dock से खोलिए, वहीं से चलिए\n- आवाज़ अब नीचे वाले बार में दिखती है\n- नया डाउनलोड: सीरीज़ → सीज़न → एपिसोड फ़ोटो और कहानी के साथ, 99% पर अटकना ठीक, \"डाउनलोड में देखिए\" दबाइए\n- लाइव टीवी: ▲▼ से चैनल बदलिए, C दबाकर चैनल सूची, अभी क्या चल रहा है, \"आपके लिए\"\n- सेटिंग्स: पूरा रीसेट, \"सब भूल जाइए\", सेटिंग्स में खोज, नया ऐप अपडेट\n- Nuvio और Stremio सोर्स सेटिंग्स में; ज़्यादा लिंक; एनीमे के सारे शो\n- अगला सीज़न, \"फ़िल्म ख़त्म होने वाली है\", धीमे नेट पर कम क्वालिटी, पसंद / नापसंद",
+    "required": false,
+    "sha256": "b4c5f8e257794d2ee99828e94f21d4407e38ea9cdbd7fc69e72fe0d2e71b35bc",
+    "size": 103350784,
+    "version": "1.0.5"
+  },
+  "v": 1
+}

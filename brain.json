@@ -1,5 +1,5 @@
 {
-  "issued": 1796741300017,
+  "issued": 1797328601981,
   "never": [
     "XDMovies"
   ],
@@ -57,8 +57,8 @@
       "nuvio:lyrin",
       "nuvio:zevran",
       "nuvio:fyndra",
-      "nuvio:RiveStream",
-      "nuvio:RogMovies",
+      "nuvio:rivestream",
+      "nuvio:rogmovies",
       "RareAnimesIndia"
     ],
     "offProviders": [
