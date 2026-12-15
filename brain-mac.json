@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797333684882,
+  "issued": 1797338122115,
   "switches": {},
   "update": {
-    "build": 8,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/mac-v1.0.7/ApnaTV-mac-arm64-1.0.7.dmg",
-    "notes": "- Film ab baar-baar loading par wapas nahi jati (Netflix, Hotstar links)\n- Apna TV do baar nahi khulta: pehle se khula ho to wahi saamne aata hai\n- Disk image se kholne par \"Applications mein le jaiye\" puchta hai aur khud le jata hai",
-    "notesEn": "- Films no longer drop back to loading again and again (Netflix, Hotstar links)\n- Apna TV opens only once: if it is already open, that one comes forward\n- Opened from the disk image, it offers \"Move to Applications\" and moves itself",
-    "notesHi": "- फ़िल्म अब बार-बार लोडिंग पर वापस नहीं जाती (Netflix, Hotstar लिंक)\n- Apna TV दो बार नहीं खुलता: पहले से खुला हो तो वही सामने आता है\n- डिस्क इमेज से खोलने पर \"Applications में ले जाइए\" पूछता है और ख़ुद ले जाता है",
+    "build": 9,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/mac-v1.0.8/ApnaTV-mac-arm64-1.0.8.dmg",
+    "notes": "- Film bahut jaldi khulti hai: link pehle se taiyaar, pichhli baar wala link sabse pehle\n- Tasveer aane ke baad dobara loading nahi\n- Har row par \"Sab dekhiye ›\": poori Netflix, JioHotstar, Anime wagairah ki list\n- Film ka agla bhaag (jaise \"The Revenge\") galti se nahi chalta\n- Auto par pehle 1080p, phir bhaari 4K files",
+    "notesEn": "- Films open much faster: links ready in advance, last played link first\n- No loading again after the picture appears\n- \"See all ›\" on every row: the full Netflix, JioHotstar, Anime and other lists\n- A film's sequel (like \"The Revenge\") no longer plays by mistake\n- On Auto, 1080p first, then heavy 4K files",
+    "notesHi": "- फ़िल्म बहुत जल्दी खुलती है: लिंक पहले से तैयार, पिछली बार वाला लिंक सबसे पहले\n- तस्वीर आने के बाद दोबारा लोडिंग नहीं\n- हर पंक्ति पर \"सब देखिए ›\": पूरी Netflix, JioHotstar, एनीमे वगैरह की सूची\n- फ़िल्म का अगला भाग (जैसे \"The Revenge\") ग़लती से नहीं चलता\n- Auto पर पहले 1080p, फिर भारी 4K फ़ाइलें",
     "required": false,
-    "sha256": "dd4e149869945882b7d7e94140432ff47de35009a50e0c5eb7233ce4fa59dc1f",
-    "size": 103388160,
-    "version": "1.0.7"
+    "sha256": "8acf582bcfa11aef656a13851aab85ffb13deb08c63dfcb6465fa76b2621be43",
+    "size": 103438336,
+    "version": "1.0.8"
   },
   "v": 1
 }
