@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797333120153,
+  "issued": 1797333684882,
   "switches": {},
   "update": {
-    "build": 7,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/mac-v1.0.6/ApnaTV-mac-arm64-1.0.6.dmg",
-    "notes": "- Laal button se window band karne par film aur channel sach mein ruk jate hain\n- Picture ka size yaad rehta hai: Live TV ka alag, films aur series ka alag\n- English chuni ho to naam, kahani, episode aur cast sab English mein\n- Episode ki kahani ab dikhti hai (Panchayat jaise shows mein bhi)\n- Home ki badi photo ab poori dikhti hai, sir nahi katte\n- Channel list (C) ka text saaf\n- Source dabaiye: uski settings, score aur \"Yahan chala\" history\n- \"Update dekhiye\" dabane par dikhta hai ki jaanch ho rahi hai",
-    "notesEn": "- Closing the window with the red button really pauses the film or channel\n- Picture size is remembered: one for Live TV, one for films and series\n- With English chosen, names, stories, episodes and cast are all in English\n- Episode stories now show (also on shows like Panchayat)\n- Home's big picture now shows whole, no cut-off heads\n- Clean text in the channel list (C)\n- Press a source: its settings, score and \"Played here\" history\n- \"Check for update\" now shows that it is checking",
-    "notesHi": "- लाल बटन से विंडो बंद करने पर फ़िल्म और चैनल सच में रुक जाते हैं\n- पिक्चर का साइज़ याद रहता है: लाइव टीवी का अलग, फ़िल्मों और सीरीज़ का अलग\n- English चुनी हो तो नाम, कहानी, एपिसोड और कलाकार सब English में\n- एपिसोड की कहानी अब दिखती है (पंचायत जैसे शो में भी)\n- होम की बड़ी फ़ोटो अब पूरी दिखती है, सिर नहीं कटते\n- चैनल सूची (C) का टेक्स्ट साफ़\n- सोर्स दबाइए: उसकी सेटिंग्स, स्कोर और \"यहाँ चला\" इतिहास\n- \"अपडेट देखिए\" दबाने पर दिखता है कि जाँच हो रही है",
+    "build": 8,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/mac-v1.0.7/ApnaTV-mac-arm64-1.0.7.dmg",
+    "notes": "- Film ab baar-baar loading par wapas nahi jati (Netflix, Hotstar links)\n- Apna TV do baar nahi khulta: pehle se khula ho to wahi saamne aata hai\n- Disk image se kholne par \"Applications mein le jaiye\" puchta hai aur khud le jata hai",
+    "notesEn": "- Films no longer drop back to loading again and again (Netflix, Hotstar links)\n- Apna TV opens only once: if it is already open, that one comes forward\n- Opened from the disk image, it offers \"Move to Applications\" and moves itself",
+    "notesHi": "- फ़िल्म अब बार-बार लोडिंग पर वापस नहीं जाती (Netflix, Hotstar लिंक)\n- Apna TV दो बार नहीं खुलता: पहले से खुला हो तो वही सामने आता है\n- डिस्क इमेज से खोलने पर \"Applications में ले जाइए\" पूछता है और ख़ुद ले जाता है",
     "required": false,
-    "sha256": "988a5c3fb12304bf61bbf51f6be4082bb78d89479b22ea2db972a7c35e969179",
-    "size": 103382528,
-    "version": "1.0.6"
+    "sha256": "dd4e149869945882b7d7e94140432ff47de35009a50e0c5eb7233ce4fa59dc1f",
+    "size": 103388160,
+    "version": "1.0.7"
   },
   "v": 1
 }
