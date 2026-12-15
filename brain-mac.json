@@ -1,10 +1,10 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797351221381,
+  "issued": 1797364078744,
   "switches": {},
   "update": {
     "build": 10,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/mac-v1.0.9/ApnaTV-mac-arm64-1.0.9.dmg",
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.9/ApnaTV-mac-arm64-1.0.9.dmg",
     "notes": "- Film turant chalti hai: title page par hi pehle se taiyaar, Back ke baad Continue bhi turant\n- Pause, Night mode, quality ya bhasha badalne par video nahi atakti\n- Pause screen mouse hilane par nahi hatti; samay upar daayein\n- Galat film/bhasha wale link chalne se pehle hi hat jaate hain\n- Live TV: channel pin, mouse se kheench kar ya ⌥ ← → se jagah badliye\n- Window band karke kholne par Home khulta hai\n- Kam RAM, \"Jagah khaali kijiye\" ab poora cache saaf karta hai",
     "notesEn": "- Films start instantly: ready on the title page, and Continue after Back is instant too\n- Pause, Night mode, quality or language changes no longer stall the video\n- The pause screen stays when the mouse moves; the clock sits top-right\n- Wrong-film and wrong-language links are dropped before they play\n- Live TV: pin channels and arrange them by dragging or with ⌥ ← →\n- Closing the window and opening it again shows Home\n- Lower memory use; \"Free up space\" now clears the whole cache",
     "notesHi": "- फ़िल्म तुरंत चलती है: title page पर ही पहले से तैयार, Back के बाद Continue भी तुरंत\n- Pause, Night mode, quality या भाषा बदलने पर video नहीं अटकती\n- Pause screen mouse हिलाने पर नहीं हटती; समय ऊपर दाएँ\n- ग़लत फ़िल्म या ग़लत भाषा वाले link चलने से पहले ही हट जाते हैं\n- Live TV: channel pin कीजिए, mouse से खींचकर या ⌥ ← → से जगह बदलिए\n- Window बंद करके खोलने पर Home खुलता है\n- कम RAM; \"जगह ख़ाली कीजिए\" अब पूरा cache साफ़ करता है",
