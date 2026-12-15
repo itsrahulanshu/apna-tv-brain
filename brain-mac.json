@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797364078744,
+  "issued": 1797373173983,
   "switches": {},
   "update": {
-    "build": 10,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.9/ApnaTV-mac-arm64-1.0.9.dmg",
-    "notes": "- Film turant chalti hai: title page par hi pehle se taiyaar, Back ke baad Continue bhi turant\n- Pause, Night mode, quality ya bhasha badalne par video nahi atakti\n- Pause screen mouse hilane par nahi hatti; samay upar daayein\n- Galat film/bhasha wale link chalne se pehle hi hat jaate hain\n- Live TV: channel pin, mouse se kheench kar ya ⌥ ← → se jagah badliye\n- Window band karke kholne par Home khulta hai\n- Kam RAM, \"Jagah khaali kijiye\" ab poora cache saaf karta hai",
-    "notesEn": "- Films start instantly: ready on the title page, and Continue after Back is instant too\n- Pause, Night mode, quality or language changes no longer stall the video\n- The pause screen stays when the mouse moves; the clock sits top-right\n- Wrong-film and wrong-language links are dropped before they play\n- Live TV: pin channels and arrange them by dragging or with ⌥ ← →\n- Closing the window and opening it again shows Home\n- Lower memory use; \"Free up space\" now clears the whole cache",
-    "notesHi": "- फ़िल्म तुरंत चलती है: title page पर ही पहले से तैयार, Back के बाद Continue भी तुरंत\n- Pause, Night mode, quality या भाषा बदलने पर video नहीं अटकती\n- Pause screen mouse हिलाने पर नहीं हटती; समय ऊपर दाएँ\n- ग़लत फ़िल्म या ग़लत भाषा वाले link चलने से पहले ही हट जाते हैं\n- Live TV: channel pin कीजिए, mouse से खींचकर या ⌥ ← → से जगह बदलिए\n- Window बंद करके खोलने पर Home खुलता है\n- कम RAM; \"जगह ख़ाली कीजिए\" अब पूरा cache साफ़ करता है",
+    "build": 11,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.10/ApnaTV-mac-arm64-1.0.10.dmg",
+    "notes": "- Auto quality YouTube jaisi: net achha ho to upar, sach mein atke to neeche; chuni hui 4K/1080p par saare link aazmaaye jaate hain\n- Agla episode pehle se taiyaar: \"Agla episode\" dabaate hi turant chalta hai\n- Film disk par 5 minute aage tak load hoti hai, aage-peeche jaana tez\n- Hindi pehli bhasha ho to Continue bhi Hindi mein; galat naam wale link pehchaane jaate hain\n- Picture size (Original/Zoom/Stretch) poore app mein ek hi, hamesha yaad\n- Live TV: phone jaise HD aur SD dono ke source, chalne wala link pehle, band link par saaf likha\n- Jio Tv + ke channels ab chalte hain (sab chaabiyaan padhi jaati hain)\n- Pause screen par naam neeche-baayein, notice gehre rang ke, Home banner ke teer naam nahi chhupaate",
+    "notesEn": "- Auto quality like YouTube: goes up on a good connection and down only on real stalls; a chosen 4K/1080p tries every link of it before falling back, and says so\n- The next episode is ready ahead: \"Next episode\" plays instantly\n- Films read 5 minutes ahead to disk, so seeking is fast\n- With Hindi as first language, Continue plays Hindi too; mislabelled links are caught\n- Picture size (Original/Zoom/Stretch) is one app-wide setting and is always remembered\n- Live TV: HD and SD sources together like the phone, a working link first, dead links clearly marked\n- Jio Tv + channels now play (all their keys are read)\n- Pause screen title sits bottom-left, notices are dark and quiet, and the Home banner arrows no longer cover titles",
+    "notesHi": "- Auto quality YouTube जैसी: net अच्छा हो तो ऊपर, सच में अटके तो नीचे; चुनी हुई 4K/1080p के सारे link आज़माए जाते हैं\n- अगला episode पहले से तैयार: \"Agla episode\" दबाते ही तुरंत चलता है\n- फ़िल्म disk पर 5 मिनट आगे तक load होती है, आगे-पीछे जाना तेज़\n- Hindi पहली भाषा हो तो Continue भी Hindi में; ग़लत नाम वाले link पहचाने जाते हैं\n- Picture size (Original/Zoom/Stretch) पूरे ऐप में एक ही, हमेशा याद\n- Live TV: phone जैसे HD और SD दोनों के source, चलने वाला link पहले, बंद link पर साफ़ लिखा\n- Jio Tv + के channels अब चलते हैं (सारी चाबियाँ पढ़ी जाती हैं)\n- Pause screen पर नाम नीचे-बाएँ, notice गहरे रंग के, Home banner के तीर नाम नहीं छुपाते",
     "required": false,
-    "sha256": "3ff91a8265a8caf85efc1b482b8b346e5c7613532ec5b974b23864f547580341",
-    "size": 103540736,
-    "version": "1.0.9"
+    "sha256": "8b2afd8b371e6468be17225b83529f15ea4e54357d5615edfd1ba76897b20809",
+    "size": 103703040,
+    "version": "1.0.10"
   },
   "v": 1
 }
