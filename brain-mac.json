@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797373306461,
+  "issued": 1797392395555,
   "switches": {},
   "update": {
-    "build": 11,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.10/ApnaTV-mac-arm64-1.0.10.dmg",
-    "notes": "- Films aur web series turant chalti hain, bina atke\n- Live TV ke saare channels, chalne wala link apne aap\n- Hindi pehle, quality net ke hisaab se apne aap\n- Agla episode ek click mein, turant",
-    "notesEn": "- Films and web series start instantly and play smoothly\n- All Live TV channels, with a working link picked for you\n- Hindi first, and quality that adjusts to your internet\n- The next episode plays in one click, instantly",
-    "notesHi": "- फ़िल्में और web series तुरंत चलती हैं, बिना अटके\n- Live TV के सारे channel, चलने वाला link अपने आप\n- Hindi पहले, quality net के हिसाब से अपने आप\n- अगला episode एक click में, तुरंत",
+    "build": 13,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.12/ApnaTV-mac-arm64-1.0.12.dmg",
+    "notes": "- Films aur web series turant chalti hain, Hindi pehle\n- Aapki pasand se films: Bollywood dekhein to Bollywood aaye\n- Har film par IMDb rating, aur naye episodes ke liye ek button\n- Live TV ke saare channels, chalne wala link apne aap",
+    "notesEn": "- Films and web series start instantly, in Hindi first\n- Picks from your taste: watch Bollywood, get Bollywood\n- IMDb ratings on every title, and one button for new episodes\n- All Live TV channels, with a working link picked for you",
+    "notesHi": "- फ़िल्में और web series तुरंत चलती हैं, Hindi पहले\n- आपकी पसंद से फ़िल्में: Bollywood देखें तो Bollywood आए\n- हर film पर IMDb rating, और नए episodes के लिए एक button\n- Live TV के सारे channel, चलने वाला link अपने आप",
     "required": false,
-    "sha256": "8b2afd8b371e6468be17225b83529f15ea4e54357d5615edfd1ba76897b20809",
-    "size": 103703040,
-    "version": "1.0.10"
+    "sha256": "f6c5fd3e7a6ff36cd090417db6b834dca3eb79b2ddec21a51f3166b0df471ada",
+    "size": 103959040,
+    "version": "1.0.12"
   },
   "v": 1
 }
