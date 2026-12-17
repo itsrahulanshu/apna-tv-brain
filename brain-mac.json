@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797392395555,
+  "issued": 1797478965531,
   "switches": {},
   "update": {
-    "build": 13,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.12/ApnaTV-mac-arm64-1.0.12.dmg",
-    "notes": "- Films aur web series turant chalti hain, Hindi pehle\n- Aapki pasand se films: Bollywood dekhein to Bollywood aaye\n- Har film par IMDb rating, aur naye episodes ke liye ek button\n- Live TV ke saare channels, chalne wala link apne aap",
-    "notesEn": "- Films and web series start instantly, in Hindi first\n- Picks from your taste: watch Bollywood, get Bollywood\n- IMDb ratings on every title, and one button for new episodes\n- All Live TV channels, with a working link picked for you",
-    "notesHi": "- फ़िल्में और web series तुरंत चलती हैं, Hindi पहले\n- आपकी पसंद से फ़िल्में: Bollywood देखें तो Bollywood आए\n- हर film पर IMDb rating, और नए episodes के लिए एक button\n- Live TV के सारे channel, चलने वाला link अपने आप",
+    "build": 14,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.13/ApnaTV-mac-arm64-1.0.13.dmg",
+    "notes": "- Films aur web series turant chalti hain, Hindi pehle\n- Search mein sirf sahi title, ek title ka ek card\n- Live TV ke saare channels, picture turant, atakne par agla link apne aap\n- Aapki pasand se films, aur har film par IMDb rating",
+    "notesEn": "- Films and web series start instantly, in Hindi first\n- Search shows the right titles, one card per title\n- All Live TV channels, quick to start, with the next link tried for you\n- Picks from your taste, with IMDb ratings on every title",
+    "notesHi": "- फ़िल्में और web series तुरंत चलती हैं, Hindi पहले\n- Search में सिर्फ़ सही title, एक title का एक card\n- Live TV के सारे channel, तस्वीर तुरंत, अटकने पर अगला link अपने आप\n- आपकी पसंद से फ़िल्में, और हर film पर IMDb rating",
     "required": false,
-    "sha256": "f6c5fd3e7a6ff36cd090417db6b834dca3eb79b2ddec21a51f3166b0df471ada",
-    "size": 103959040,
-    "version": "1.0.12"
+    "sha256": "83d4b2a2d4cff37cf40eabfd34b1b1952ffca79579fcb1254d0f559198b4bf2b",
+    "size": 103967744,
+    "version": "1.0.13"
   },
   "v": 1
 }
