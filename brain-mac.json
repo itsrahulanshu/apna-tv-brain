@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797507538406,
+  "issued": 1797530064050,
   "switches": {},
   "update": {
-    "build": 15,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.14/ApnaTV-mac-arm64-1.0.14.dmg",
-    "notes": "- Download dheema ho to ab apne aap tez server par chala jata hai\n- Download page par \"Want it even faster?\": sabse tez server dhoondhiye, link copy kijiye\n- Copy kiya link Motrix, Folx ya Plexo (WiFi + Ethernet + hotspot saath mein) mein chalta hai\n- \"Slow internet\" ab tabhi dikhta hai jab sach mein aapka net dheema ho",
-    "notesEn": "- Slow downloads now move to a faster server by themselves\n- \"Want it even faster?\" on the download page: find the fastest server and copy the link\n- Copied links work in download managers like Motrix, Folx or Plexo (Wi-Fi + Ethernet + hotspot together)\n- \"Slow internet\" shows only when your own internet is slow",
-    "notesHi": "- Download धीमा हो तो अब अपने आप तेज़ server पर चला जाता है\n- Download page पर \"Want it even faster?\": सबसे तेज़ server ढूँढिए, link copy कीजिए\n- Copy किया link Motrix, Folx या Plexo (WiFi + Ethernet + hotspot साथ में) में चलता है\n- \"Slow internet\" अब तभी दिखता है जब सच में आपका net धीमा हो",
+    "build": 16,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.15/ApnaTV-mac-arm64-1.0.15.dmg",
+    "notes": "- Ab sahi film hi chalti hai, same naam wali doosri film nahi.\n- Pehle dekhi film dobara turant chalti hai.\n- Settings mein dekhiye kaunsa source sabse achha chal raha hai.",
+    "notesEn": "- The right film now plays, not another film with the same name.\n- A film you watched before starts again at once.\n- Settings now shows which sources work best.",
+    "notesHi": "- अब सही film ही चलती है, same नाम वाली दूसरी film नहीं।\n- पहले देखी film दोबारा तुरंत चलती है।\n- Settings में देखिए कौन सा source सबसे अच्छा चल रहा है।",
     "required": false,
-    "sha256": "e0126125f305d288104c58e68c1927680dcff09b9aadea10ce832e24af5b6b73",
-    "size": 103987712,
-    "version": "1.0.14"
+    "sha256": "77a0dc121477016d30cdd7207ae4583acc099caa9d55571a00218e0e75ef6dbf",
+    "size": 103973888,
+    "version": "1.0.15"
   },
   "v": 1
 }
