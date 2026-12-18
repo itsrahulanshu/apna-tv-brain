@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797530064050,
+  "issued": 1797627571862,
   "switches": {},
   "update": {
-    "build": 16,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.15/ApnaTV-mac-arm64-1.0.15.dmg",
-    "notes": "- Ab sahi film hi chalti hai, same naam wali doosri film nahi.\n- Pehle dekhi film dobara turant chalti hai.\n- Settings mein dekhiye kaunsa source sabse achha chal raha hai.",
-    "notesEn": "- The right film now plays, not another film with the same name.\n- A film you watched before starts again at once.\n- Settings now shows which sources work best.",
-    "notesHi": "- अब सही film ही चलती है, same नाम वाली दूसरी film नहीं।\n- पहले देखी film दोबारा तुरंत चलती है।\n- Settings में देखिए कौन सा source सबसे अच्छा चल रहा है।",
+    "build": 17,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.16/ApnaTV-mac-arm64-1.0.16.dmg",
+    "notes": "- Film ab aur smooth chalti hai, beech mein bahut kam rukti hai.\n- Poori dekhi film par \"Already watched\" dikhta hai.\n- Downloads page ab saaf aur aasaan hai.",
+    "notesEn": "- Smoother playback: films stop to buffer much less.\n- Films you have finished now show \"Already watched\".\n- The Downloads page is cleaner and easier to use.",
+    "notesHi": "- Film अब और smooth चलती है, बीच में बहुत कम रुकती है।\n- पूरी देखी film पर \"Already watched\" दिखता है।\n- Downloads page अब साफ़ और आसान है।",
     "required": false,
-    "sha256": "77a0dc121477016d30cdd7207ae4583acc099caa9d55571a00218e0e75ef6dbf",
-    "size": 103973888,
-    "version": "1.0.15"
+    "sha256": "d837e24e08bbed97305fe28859913e118a19dedac3eb964fee593596ab93c4cf",
+    "size": 104850432,
+    "version": "1.0.16"
   },
   "v": 1
 }
