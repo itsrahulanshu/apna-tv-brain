@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797627571862,
+  "issued": 1797632052638,
   "switches": {},
   "update": {
-    "build": 17,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.16/ApnaTV-mac-arm64-1.0.16.dmg",
+    "build": 18,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.17/ApnaTV-mac-arm64-1.0.17.dmg",
     "notes": "- Film ab aur smooth chalti hai, beech mein bahut kam rukti hai.\n- Poori dekhi film par \"Already watched\" dikhta hai.\n- Downloads page ab saaf aur aasaan hai.",
     "notesEn": "- Smoother playback: films stop to buffer much less.\n- Films you have finished now show \"Already watched\".\n- The Downloads page is cleaner and easier to use.",
     "notesHi": "- Film अब और smooth चलती है, बीच में बहुत कम रुकती है।\n- पूरी देखी film पर \"Already watched\" दिखता है।\n- Downloads page अब साफ़ और आसान है।",
     "required": false,
-    "sha256": "d837e24e08bbed97305fe28859913e118a19dedac3eb964fee593596ab93c4cf",
-    "size": 104850432,
-    "version": "1.0.16"
+    "sha256": "9d125f20a2313eb9a970adec190683831e98f7f96a4349774b7414b4cc2b0156",
+    "size": 104851968,
+    "version": "1.0.17"
   },
   "v": 1
 }
