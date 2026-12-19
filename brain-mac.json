@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797639388771,
+  "issued": 1797642029118,
   "switches": {},
   "update": {
-    "build": 19,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.18/ApnaTV-mac-arm64-1.0.18.dmg",
-    "notes": "- Search aur smart: galat spelling likhne par bhi sahi film milti hai, pehle akshar se results.\n- Web series rows mein ab asli web series, daily TV serial nahi.\n- Player mein upar film ka naam aur saal dikhta hai.",
-    "notesEn": "- Smarter search: misspelt names still find the right film, results start from the first letter.\n- Web series rows now show real web series, not daily TV serials.\n- The player shows the film's name and year at the top.",
-    "notesHi": "- Search और smart: गलत spelling लिखने पर भी सही film मिलती है, पहले अक्षर से results।\n- Web series rows में अब असली web series, daily TV serial नहीं।\n- Player में ऊपर film का नाम और साल दिखता है।",
+    "build": 20,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.19/ApnaTV-mac-arm64-1.0.19.dmg",
+    "notes": "- Download mein ab sample/trailer file nahi aati.\n- Kam picture quality chunna ab kaam karta hai.\n- Chhote bug fixes.",
+    "notesEn": "- Downloads skip sample and trailer files.\n- Picking a lower picture quality now works.\n- Minor bug fixes.",
+    "notesHi": "- Download में अब sample/trailer file नहीं आती।\n- कम picture quality चुनना अब काम करता है।\n- छोटे bug fixes।",
     "required": false,
-    "sha256": "97ed1e9532b956834f5911f6652f72c02c629a466f9e62c216a268e977831c74",
-    "size": 104845824,
-    "version": "1.0.18"
+    "sha256": "336a1ad55cc5ac32d3203efaeb5215e71e42382dd07f9cb73f6f1dc7f083ccfa",
+    "size": 104848896,
+    "version": "1.0.19"
   },
   "v": 1
 }
