@@ -1,5 +1,5 @@
 {
-  "issued": 1797328601981,
+  "issued": 1797756155535,
   "never": [
     "XDMovies"
   ],
@@ -128,20 +128,20 @@
     "apks": {
       "universal": {
         "mirror": null,
-        "sha256": "b5cbe1f94a25d146ace22c5bcf5aacdabf2bae744b8d51c9b89b77737512172e",
-        "size": 30541965,
-        "url": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/v5.5.10/ApnaTV-5.5.10.apk"
+        "sha256": "8994601c5a0644a3ee8e500b45ab915296373dc66506d20c2621f21270aee7ea",
+        "size": 30635525,
+        "url": "https://github.com/itsrahulanshu/apna-tv-brain/releases/download/v5.5.12/ApnaTV-5.5.12.apk"
       }
     },
-    "minSdk": 28,
-    "notes": "Download quality ab sahi; App aur halka, tez; Film page saaf aur tez",
-    "notesEn": "Download quality now correct; Lighter, faster app; Cleaner, faster film page",
-    "notesHi": "डाउनलोड क्वालिटी अब सही; ऐप और हल्का, तेज़; फ़िल्म पेज साफ़ और तेज़",
-    "phoneFrom": 1796741299985,
+    "minSdk": 26,
+    "notes": "Original film pehle, cam copy nahi; Chhote TV par smooth play; Phone par naya Live TV",
+    "notesEn": "Original films, no cam copies; Smoother play on small TVs; New Live TV look on phone",
+    "notesHi": "ओरिजिनल फ़िल्म पहले, कैम कॉपी नहीं; छोटे टीवी पर स्मूथ प्ले; फ़ोन पर नया लाइव टीवी",
+    "phoneFrom": 1797756155504,
     "required": false,
-    "tvFrom": 1796741299985,
-    "versionCode": 491921,
-    "versionName": "5.5.10"
+    "tvFrom": 1797756155504,
+    "versionCode": 508837,
+    "versionName": "5.5.12"
   },
   "v": 1
 }
