@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797678694560,
+  "issued": 1797968026403,
   "switches": {},
   "update": {
-    "build": 21,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.20/ApnaTV-mac-arm64-1.0.20.dmg",
-    "notes": "- Source ko picture quality (4K, 1080p, 720p) se filter kijiye.\n- Source list ab saaf, kam labels ke saath.\n- Chhote design sudhaar.",
-    "notesEn": "- Filter sources by picture quality (4K, 1080p, 720p).\n- Cleaner source list with fewer labels.\n- Small design improvements.",
-    "notesHi": "- Source को picture quality (4K, 1080p, 720p) से filter कीजिए।\n- Source list अब साफ़, कम labels के साथ।\n- छोटे design सुधार।",
+    "build": 28,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.26/ApnaTV-mac-arm64-1.0.26.dmg",
+    "notes": "- Auto quality ab achhi speed par badi 4K file bhi chalati hai.\n- Back karke turant dobara kholo, film usi quality mein turant chalegi.\n- Live TV channel jaldi khulte hain.",
+    "notesEn": "- Auto quality now plays large 4K files when the speed is good.\n- Reopen a film right after going back and it continues instantly in the same quality.\n- Live TV channels open faster.",
+    "notesHi": "- ऑटो क्वालिटी अब अच्छी स्पीड पर बड़ी 4K फ़ाइल भी चलाती है।\n- बैक करके तुरंत दोबारा खोलो, फ़िल्म उसी क्वालिटी में तुरंत चलेगी।\n- लाइव टीवी चैनल जल्दी खुलते हैं।",
     "required": false,
-    "sha256": "6f5bf074ed61abd1ba7155e252c13ec1c5bffe29ef5d710c7ba9e6033a5a6c2c",
-    "size": 104847360,
-    "version": "1.0.20"
+    "sha256": "e785d7550f82e5313d251ddbd03e19445ad506a89f74c4039ecb64d32c5bc736",
+    "size": 104865792,
+    "version": "1.0.26"
   },
   "v": 1
 }
