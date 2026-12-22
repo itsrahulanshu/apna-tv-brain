@@ -41,10 +41,8 @@
   "repos": [],
   "sources": {
     "bottom": [
-      "VegaMovies",
       "Desicinemas",
       "Hdmovie2",
-      "Bollyflix",
       "OttSource",
       "EasyPlayProvider",
       "DamiTVProvider",
@@ -62,6 +60,7 @@
       "RareAnimesIndia"
     ],
     "offProviders": [
+      "VegaMovies",
       "📺 ZEE 5"
     ],
     "top": [
@@ -105,18 +104,17 @@
       "nuvio:phraxis"
     ],
     "topFilms": [
-      "nuvio:apna-moviebox",
+      "MovieBoxProvider",
       "stremio:org.debridin.cinema",
-      "nuvio:apna-movy",
       "nuvio:karnis",
       "nuvio:soryn",
       "nuvio:phraxis",
       "NetNaija"
     ],
     "topSeries": [
-      "nuvio:apna-moviebox",
+      "MovieBoxProvider",
       "stremio:org.debridin.cinema",
-      "nuvio:apna-movy",
+      "nuvio:apna-moviebox",
       "nuvio:karnis",
       "nuvio:soryn",
       "nuvio:phraxis",
