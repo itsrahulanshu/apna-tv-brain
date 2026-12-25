@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1797968026403,
+  "issued": 1798199657916,
   "switches": {},
   "update": {
-    "build": 28,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.26/ApnaTV-mac-arm64-1.0.26.dmg",
-    "notes": "- Auto quality ab achhi speed par badi 4K file bhi chalati hai.\n- Back karke turant dobara kholo, film usi quality mein turant chalegi.\n- Live TV channel jaldi khulte hain.",
-    "notesEn": "- Auto quality now plays large 4K files when the speed is good.\n- Reopen a film right after going back and it continues instantly in the same quality.\n- Live TV channels open faster.",
-    "notesHi": "- ऑटो क्वालिटी अब अच्छी स्पीड पर बड़ी 4K फ़ाइल भी चलाती है।\n- बैक करके तुरंत दोबारा खोलो, फ़िल्म उसी क्वालिटी में तुरंत चलेगी।\n- लाइव टीवी चैनल जल्दी खुलते हैं।",
+    "build": 39,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.27/ApnaTV-mac-arm64-1.0.27.dmg",
+    "notes": "- Trackpad par do ungliyon se volume, aage-peeche aur full screen kijiye.\n- Options khule hon tab bhi mute, volume aur full screen chalte hain.\n- Film ki speed aur volume waise hi rehte hain jaise aapne rakhe.",
+    "notesEn": "- Use two fingers on the trackpad to change volume, skip forward or back, and go full screen.\n- Mute, volume and full screen also work while the options are open.\n- Playback speed and volume stay the way you set them.",
+    "notesHi": "- ट्रैकपैड पर दो उँगलियों से वॉल्यूम, आगे-पीछे और फ़ुल स्क्रीन कीजिए।\n- ऑप्शन खुले हों तब भी म्यूट, वॉल्यूम और फ़ुल स्क्रीन चलते हैं।\n- फ़िल्म की स्पीड और वॉल्यूम वैसे ही रहते हैं जैसे आपने रखे।",
     "required": false,
-    "sha256": "e785d7550f82e5313d251ddbd03e19445ad506a89f74c4039ecb64d32c5bc736",
-    "size": 104865792,
-    "version": "1.0.26"
+    "sha256": "eaebf5a96fd6143ff8ed6d86e7ebf4d717d272efdfcf5450159dc8b13543745a",
+    "size": 105001984,
+    "version": "1.0.27"
   },
   "v": 1
 }
