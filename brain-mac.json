@@ -1,17 +1,17 @@
 {
   "file": "brain-mac.json",
-  "issued": 1798199657916,
+  "issued": 1798342884942,
   "switches": {},
   "update": {
-    "build": 39,
-    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.27/ApnaTV-mac-arm64-1.0.27.dmg",
-    "notes": "- Trackpad par do ungliyon se volume, aage-peeche aur full screen kijiye.\n- Options khule hon tab bhi mute, volume aur full screen chalte hain.\n- Film ki speed aur volume waise hi rehte hain jaise aapne rakhe.",
-    "notesEn": "- Use two fingers on the trackpad to change volume, skip forward or back, and go full screen.\n- Mute, volume and full screen also work while the options are open.\n- Playback speed and volume stay the way you set them.",
-    "notesHi": "- ट्रैकपैड पर दो उँगलियों से वॉल्यूम, आगे-पीछे और फ़ुल स्क्रीन कीजिए।\n- ऑप्शन खुले हों तब भी म्यूट, वॉल्यूम और फ़ुल स्क्रीन चलते हैं।\n- फ़िल्म की स्पीड और वॉल्यूम वैसे ही रहते हैं जैसे आपने रखे।",
+    "build": 54,
+    "dmg": "https://github.com/itsrahulanshu/apna-tv-mac/releases/download/mac-v1.0.28/ApnaTV-mac-arm64-1.0.28.dmg",
+    "notes": "- Film chalu hone mein kharab link kam aayenge.\n- Dekh li se film hata sakte hain.\n- Pause mein aage-peeche karne par film khud nahi chalegi.",
+    "notesEn": "- Films start with fewer failed links.\n- You can remove films from Already watched.\n- Skipping while paused no longer starts the film.",
+    "notesHi": "- फ़िल्म चालू होने में ख़राब लिंक कम आएँगे।\n- देख ली से फ़िल्म हटा सकते हैं।\n- पॉज़ में आगे-पीछे करने पर फ़िल्म ख़ुद नहीं चलेगी।",
     "required": false,
-    "sha256": "eaebf5a96fd6143ff8ed6d86e7ebf4d717d272efdfcf5450159dc8b13543745a",
-    "size": 105001984,
-    "version": "1.0.27"
+    "sha256": "9f23a2f91eb81a39474acefed5c3c790e470f8ff56351e03790654a6034b2e86",
+    "size": 105045504,
+    "version": "1.0.28"
   },
   "v": 1
 }
